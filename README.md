@@ -8,6 +8,12 @@
 
 상세 안내와 최신 판: https://selap.co.kr/support/self-check/
 
+| 실행 화면 | 결과 보고서 (report.html) |
+|---|---|
+| ![실행 화면](docs/img/selfcheck-terminal.png) | ![결과 보고서](docs/img/selfcheck-report.png) |
+
+위 화면은 시험용으로 만든 가짜 서버 자료를 점검한 예시입니다(실제 서버가 아닙니다).
+
 ## 파일
 
 | 파일 | 대상 |
