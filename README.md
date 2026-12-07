@@ -69,6 +69,11 @@ Get-FileHash .\selq_selfcheck_windows.ps1 -Algorithm SHA256
 3. 결과 폴더를 그대로 보관하세요.
 4. 전문 조사를 받으세요. 문의: https://selap.co.kr/support/inquiry/
 
+## 라이선스
+
+Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). "SELap", "SELQ" 이름과 로고는 라이선스 대상이 아닙니다.
+원본인지는 위의 SHA-256 값이나 홈페이지에 적힌 값으로 확인하세요.
+
 ---
 
 SELap · https://selap.co.kr
