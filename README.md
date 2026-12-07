@@ -69,6 +69,11 @@ Get-FileHash .\selq_selfcheck_windows.ps1 -Algorithm SHA256
 3. 결과 폴더를 그대로 보관하세요.
 4. 전문 조사를 받으세요. 문의: https://selap.co.kr/support/inquiry/
 
+## 함께 보기
+
+- 한 번의 점검을 넘어 계속 지켜보려면: [SelS](https://github.com/selap-official/sels) (무료 로컬 AI 보안관제 도구, Apache 2.0)
+- 상세 안내와 최신 판: https://selap.co.kr/support/self-check/
+
 ## 라이선스
 
 Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)). "SELap", "SELQ" 이름과 로고는 라이선스 대상이 아닙니다.
